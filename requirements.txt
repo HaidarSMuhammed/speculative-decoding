@@ -1,0 +1,7 @@
+torch
+transformers>=5.27
+numpy
+scipy
+matplotlib
+pytest
+pillow
